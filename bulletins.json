@@ -1,9 +1,26 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-23T18:30:00Z",
-  "latestArgusVersion": "1.1.8",
+  "updatedAt": "2026-11-29T21:10:00Z",
+  "latestArgusVersion": "1.2.0",
   "portalUrl": "https://aetheltech-lab.github.io/Aetheltech_Portal/",
   "bulletins": [
+    {
+      "id": "nexus-ai-v8-3-0-unified-argus-v1-2-0",
+      "brokers": ["ALL"],
+      "severity": "INFO",
+      "category": "PLATFORM_RELEASE",
+      "title": "NEXUS AI v8.3.0 RELEASED — UNIFIED ARGUS v1.2.0 IN FREE CIVIC HUD",
+      "tickerText": "AETHELTECH RELEASE: Nexus AI v8.3.0 unifies Argus v1.2.0 inside the free Civic HUD sector (27 markets, EU MiCA Kraken Spot EUR/USDC, Trade-Only API Guard, 4-stage ATR exits & Windows DPAPI Vault)",
+      "details": [
+        "Standalone Argus installers have been consolidated into Nexus AI v8.3.0 on the Aetheltech Portal.",
+        "Argus v1.2.0 is available free in the Civic HUD sector with 27 zero-duplicate markets, EU MiCA Kraken Spot (EUR/USDC), Alpaca, and 8 MT5 ECN brokers.",
+        "Upgrading via Nexus_AI_Setup.exe automatically preserves your local Broker Vault and Documents\\NEXUS AI SAVES directory."
+      ],
+      "affectedSymbols": [],
+      "officialUrl": "https://aetheltech-lab.github.io/Aetheltech_Portal/",
+      "startsAt": "2026-11-29T00:00:00Z",
+      "expiresAt": "2027-01-31T23:59:59Z"
+    },
     {
       "id": "ftmo-thanksgiving-2026-thu",
       "brokers": ["FTMO_MT5"],

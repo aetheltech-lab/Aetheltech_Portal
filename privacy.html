@@ -115,14 +115,14 @@
     <div class="eyebrow">Aetheltech Legal &amp; Data Protection</div>
     <h1>Privacy Policy &amp; GDPR Notice</h1>
     <div class="meta">
-      <strong>Effective Date:</strong> November 22, 2026 &nbsp;|&nbsp;
-      <strong>Scope:</strong> Aetheltech Web Portal, Argus Trading Platform &amp; Nexus AI
+      <strong>Effective Date:</strong> November 29, 2026 &nbsp;|&nbsp;
+      <strong>Scope:</strong> Aetheltech Web Portal &amp; Nexus AI Ecosystem (v8.3.0, including Integrated Argus v1.2.0 Module &amp; Nexus AI Mobile)
     </div>
 
     <p>
       Aetheltech (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) develops and operates the
-      <strong>Aetheltech Web Portal</strong>, the <strong>Argus Trading Platform</strong> desktop application,
-      and the <strong>Nexus AI</strong> desktop and Android mobile applications. We are committed to
+      <strong>Aetheltech Web Portal</strong> and the <strong>Nexus AI</strong> Windows desktop (with its integrated
+      <strong>Argus v1.2.0</strong> quantitative execution module) and Android mobile applications. We are committed to
       local-first privacy and compliance with the European Union General Data Protection Regulation
       (<strong>GDPR, Regulation (EU) 2016/679</strong>) and applicable Greek data protection law.
     </p>
@@ -149,14 +149,14 @@
       <li><strong>Affiliate &amp; Partner Disclosures:</strong> The portal may include verified partner or affiliate links (including Impact Radius or infrastructure partners). Clicking an outbound partner link is subject to that third party&rsquo;s privacy and cookie policies.</li>
     </ul>
 
-    <h2>3. Argus Trading Platform (Windows Desktop)</h2>
+    <h2>3. Integrated Argus Module (Windows Desktop Inside Nexus AI)</h2>
     <ul>
-      <li><strong>Local Encrypted Broker Vault:</strong> Credentials for Alpaca Markets and supported MetaTrader 5 (MT5) brokers are encrypted exclusively on your local Windows machine using OS-level Windows DPAPI (Electron <code>safeStorage</code>). Credentials are never uploaded to Aetheltech servers.</li>
-      <li><strong>Local Execution &amp; Compliance Records:</strong> Trade ledgers (SQLite), historical backtest caches, Compliance &amp; Prop Firm Equity Guard rules, and the credential-free local status file (<code>argus_live_status.json</code>) remain stored locally in your user profile directory.</li>
-      <li><strong>Client Email &amp; Licensing:</strong> Your registered B2B client email is stored locally and transmitted to Aetheltech&rsquo;s Firebase Cloud Functions solely to verify 7-day license status and generate Stripe Checkout invoices for applicable Live Real-Money accounts (Demo, Paper, and Local Sandbox accounts are exempt).</li>
+      <li><strong>Local Encrypted Broker Vault &amp; Non-Custodial Guard:</strong> Credentials for Kraken Spot, Alpaca Markets, and supported MetaTrader 5 (MT5) brokers are encrypted exclusively on your local Windows machine using OS-level Windows DPAPI (Electron <code>safeStorage</code>) and are never uploaded to Aetheltech servers or external AI models. For Kraken Spot, Argus enforces EU MiCA-compliant <code>EUR</code> and <code>USDC</code> quote pairs only and performs a mandatory read-only permission check to reject API keys that have withdrawal permissions enabled.</li>
+      <li><strong>Local Execution &amp; Compliance Records:</strong> Trade ledgers (SQLite), historical backtest caches, Compliance &amp; Prop Firm Equity Guard rules, Isolated Altcoin Risk Pool settings, and the credential-free local status file (<code>argus_live_status.json</code>) remain stored locally in your user profile directory.</li>
+      <li><strong>Client Email &amp; Licensing:</strong> Your registered client email is stored locally and transmitted to Aetheltech&rsquo;s Firebase Cloud Functions solely to verify 7-day license status and generate Stripe Checkout invoices for applicable Live Real-Money accounts (Demo, Paper, and Local Sandbox accounts are exempt).</li>
       <li><strong>Payment Processing:</strong> All performance-fee settlements are processed directly by <strong>Stripe</strong>. Aetheltech never sees, receives, or stores credit card or banking credentials.</li>
-      <li><strong>Non-Advisory Notice:</strong> Argus Trading Platform is an automated technical execution and telemetry tool, not a financial advisor or licensed brokerage (MiFID II non-advisory boundary).</li>
-      <li><strong>Personal-Use &amp; Anti-Rebroadcasting Policy:</strong> Standard Argus licenses are strictly limited to personal, single-account trading. Connecting Argus to Copy Trading Strategy Provider accounts, PAMM/MAM master accounts, third-party trade copiers, or commercial signal rebroadcasting without written authorization from Aetheltech is prohibited and may result in immediate remote license revocation.</li>
+      <li><strong>Non-Advisory Scope (MiFID II &amp; EU MiCA):</strong> Argus Trading Platform is locally executed technical execution and quantitative analytics software, not an investment advisor, licensed brokerage, or Crypto-Asset Service Provider (CASP).</li>
+      <li><strong>Personal-Use License &amp; Tax Reporting Responsibility:</strong> Standard Argus licenses authorize personal, single-user operation on the licensee&rsquo;s own accounts; unauthorized commercial signal rebroadcasting, third-party trade-copier syndication, or unlicensed PAMM/MAM operation is not permitted and may result in license revocation. Users remain solely responsible for local regulatory compliance and all applicable capital gains, income, and crypto-asset tax declarations (including filings with the Independent Authority for Public Revenue — <strong>AADE</strong> in Greece, where applicable).</li>
     </ul>
 
     <h2>4. Nexus AI (Desktop &amp; Android Mobile Permissions)</h2>
@@ -180,7 +180,7 @@
       <li><strong>Google Firebase:</strong> Authentication, license-status verification, and optional opt-in portal analytics.</li>
       <li><strong>Stripe:</strong> Secure payment processing and invoice receipts for Argus Live accounts.</li>
       <li><strong>Google Gemini API:</strong> Processing AI chat and voice interactions (via user-configured keys in Nexus AI).</li>
-      <li><strong>Official Broker &amp; Market Data Endpoints:</strong> Alpaca Markets API, local MetaTrader 5 terminals, Binance/Kraken public market data, and TradingView embedded chart widgets.</li>
+      <li><strong>Official Broker, Exchange &amp; Market Data Endpoints:</strong> Kraken Spot REST API (EU MiCA <code>EUR</code>/<code>USDC</code> pairs), Alpaca Markets API, local MetaTrader 5 terminals, Binance/Kraken public market data, and TradingView embedded chart widgets.</li>
       <li><strong>Printify / Etsy APIs:</strong> Only for Nexus AI users who explicitly enable the Merch Factory integration.</li>
       <li><strong>Google AdMob:</strong> Used to display advertisements to non-Pro users of the Nexus AI mobile application.</li>
     </ul>
