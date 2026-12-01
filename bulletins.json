@@ -1,85 +1,25 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-11-29T21:10:00Z",
-  "latestArgusVersion": "1.2.0",
+  "updatedAt": "2026-12-01T10:35:00Z",
+  "latestArgusVersion": "1.2.1",
   "portalUrl": "https://aetheltech-lab.github.io/Aetheltech_Portal/",
   "bulletins": [
     {
-      "id": "nexus-ai-v8-3-0-unified-argus-v1-2-0",
+      "id": "nexus-ai-v8-3-1-unified-argus-v1-2-1",
       "brokers": ["ALL"],
       "severity": "INFO",
       "category": "PLATFORM_RELEASE",
-      "title": "NEXUS AI v8.3.0 RELEASED — UNIFIED ARGUS v1.2.0 IN FREE CIVIC HUD",
-      "tickerText": "AETHELTECH RELEASE: Nexus AI v8.3.0 unifies Argus v1.2.0 inside the free Civic HUD sector (27 markets, EU MiCA Kraken Spot EUR/USDC, Trade-Only API Guard, 4-stage ATR exits & Windows DPAPI Vault)",
+      "title": "NEXUS AI v8.3.1 — UNIFIED CIVIC ARGUS v1.2.1 ACTIVE",
+      "tickerText": "AETHELTECH RELEASE: Nexus AI v8.3.1 runs ARGUS v1.2.1 natively inside the free Civic HUD sector (hardened Broker Vault & MT5 terminal isolation, 27 liquid markets, EU MiCA Kraken Spot EUR/USDC & DPAPI Vault)",
       "details": [
-        "Standalone Argus installers have been consolidated into Nexus AI v8.3.0 on the Aetheltech Portal.",
-        "Argus v1.2.0 is available free in the Civic HUD sector with 27 zero-duplicate markets, EU MiCA Kraken Spot (EUR/USDC), Alpaca, and 8 MT5 ECN brokers.",
-        "Upgrading via Nexus_AI_Setup.exe automatically preserves your local Broker Vault and Documents\\NEXUS AI SAVES directory."
+        "ARGUS v1.2.1 operates natively inside Nexus AI v8.3.1 via the free Civic HUD sector.",
+        "Includes inline Broker Vault connection-test diagnostics, strict MT5 terminal isolation across 8 ECN brokers, unified multi-broker 15% HWM settlement, EU MiCA Kraken Spot (EUR/USDC), Alpaca Markets, and 27 zero-duplicate liquid markets.",
+        "Upgrading via Nexus_AI_Setup.exe on the Aetheltech Portal automatically preserves your encrypted Broker Vault and Documents\\NEXUS AI SAVES directory."
       ],
       "affectedSymbols": [],
       "officialUrl": "https://aetheltech-lab.github.io/Aetheltech_Portal/",
       "startsAt": "2026-11-29T00:00:00Z",
-      "expiresAt": "2027-01-31T23:59:59Z"
-    },
-    {
-      "id": "ftmo-thanksgiving-2026-thu",
-      "brokers": ["FTMO_MT5"],
-      "severity": "HIGH",
-      "category": "HOLIDAY_HOURS",
-      "title": "FTMO THANKSGIVING SCHEDULE — THU 26 NOV (GMT+2)",
-      "tickerText": "FTMO THANKSGIVING THU 26 NOV (GMT+2): US Stocks CLOSED all day · US30/100/500 close 20:00 · DXY 20:15 · UKOIL 20:30 · Metals (Gold/Silver) & USOIL close 21:30 · GER40/UK100 close 23:00",
-      "details": [
-        "All times are in MetaTrader platform time (GMT+2).",
-        "Equities I CFD (US Stocks) & Agriculture: CLOSED whole day.",
-        "US30.cash, US100.cash, US500.cash, JP225.cash, US2000.cash: early close at 20:00.",
-        "DXY.cash: early close at 20:15 · UKOIL.cash: early close at 20:30.",
-        "Metals CFD (XAU/USD, XAG/USD), USOIL.cash, NATGAS.cash, HEATOIL.c: early close at 21:30.",
-        "GER40.cash & UK100.cash: early close at 23:00."
-      ],
-      "affectedSymbols": ["XAU/USD", "XAG/USD", "WTI/USD", "SPY", "QQQ", "NVDA", "TSLA", "AAPL"],
-      "officialUrl": "https://ftmo.com/en/trading-updates/",
-      "startsAt": "2026-11-23T00:00:00Z",
-      "expiresAt": "2026-11-27T01:00:00Z"
-    },
-    {
-      "id": "ftmo-thanksgiving-2026-fri",
-      "brokers": ["FTMO_MT5"],
-      "severity": "HIGH",
-      "category": "EARLY_CLOSE",
-      "title": "FTMO BLACK FRIDAY EARLY CLOSE — FRI 27 NOV (GMT+2)",
-      "tickerText": "FTMO BLACK FRIDAY FRI 27 NOV (GMT+2): US Stocks close 20:00 · Indices/DXY close 20:15 · Metals (Gold/Silver) & USOIL close 21:45 · UKOIL closes 22:00 — Adjust manual positions before early close",
-      "details": [
-        "All times are in MetaTrader platform time (GMT+2).",
-        "Equities I CFD (US Stocks): early close at 20:00.",
-        "DXY.cash, US30.cash, US100.cash, US500.cash, JP225.cash, US2000.cash: early close at 20:15.",
-        "Metals CFD (XAU/USD, XAG/USD), USOIL.cash, NATGAS.cash, HEATOIL.c: early close at 21:45.",
-        "UKOIL.cash: early close at 22:00.",
-        "CORN.c, SOYBEAN.c, WHEAT.c: late open 16:35, early close 20:05 · COTTON.c: late open 15:00, early close 20:30.",
-        "PROP GUARD TIP: Standard Pre-Weekend Auto-Flat triggers near 23:15 GMT+2 — disarm Autopilot or flatten Metals/Stocks before 19:30 GMT+2 if avoiding weekend gaps."
-      ],
-      "affectedSymbols": ["XAU/USD", "XAG/USD", "WTI/USD", "SPY", "QQQ", "NVDA", "TSLA", "AAPL"],
-      "officialUrl": "https://ftmo.com/en/trading-updates/",
-      "startsAt": "2026-11-23T00:00:00Z",
-      "expiresAt": "2026-11-28T06:00:00Z"
-    },
-    {
-      "id": "us-thanksgiving-2026-general",
-      "brokers": ["ALL"],
-      "excludeBrokers": ["FTMO_MT5"],
-      "severity": "HIGH",
-      "category": "HOLIDAY_HOURS",
-      "title": "US THANKSGIVING MARKET HOURS — THU 26 & FRI 27 NOV",
-      "tickerText": "US THANKSGIVING ADVISORY: NYSE/NASDAQ Equities CLOSED Thu 26 Nov & EARLY CLOSE 13:00 ET (20:00 GMT+2) Fri 27 Nov · Expect early Metals/Oil closes & wider holiday spreads across MT5/CFD brokers",
-      "details": [
-        "Thursday, 26 Nov 2026: US Equity markets (SPY, QQQ, NVDA, TSLA, AAPL & ETFs) are CLOSED all day.",
-        "Friday, 27 Nov 2026: US Equity markets close early at 13:00 ET (20:00 GMT+2).",
-        "CME Metals (Gold/Silver) and Energy (WTI Oil) observe shortened holiday sessions on both Thursday and Friday — verify exact cutoff times in your broker's MT5 contract specifications.",
-        "Crypto markets (24/7) remain open, though liquidity may thin during US holiday hours."
-      ],
-      "affectedSymbols": ["SPY", "QQQ", "NVDA", "TSLA", "AAPL", "XAU/USD", "XAG/USD", "WTI/USD"],
-      "officialUrl": "https://www.nyse.com/markets/hours-calendars",
-      "startsAt": "2026-11-23T00:00:00Z",
-      "expiresAt": "2026-11-28T06:00:00Z"
+      "expiresAt": "2027-02-28T23:59:59Z"
     },
     {
       "id": "mt5-overnight-swap-reminder",
@@ -90,12 +30,28 @@
       "tickerText": "BROKER ADVISORY: Overnight rollover swaps & dividend adjustments vary by broker and liquidity provider — verify current symbol contract specs in MT5 before holding positions past rollover",
       "details": [
         "Brokers regularly adjust overnight swap rates to reflect interest rate differentials, triple-swap Wednesdays, and equity dividend adjustments.",
-        "Right-click any symbol in MT5 Market Watch → Specification to inspect current Swap Long / Swap Short rates before holding overnight."
+        "Right-click any symbol in MT5 Market Watch -> Specification to inspect current Swap Long / Swap Short rates before holding overnight."
       ],
       "affectedSymbols": [],
       "officialUrl": "https://ftmo.com/en/trading-updates/",
       "startsAt": "2026-11-23T00:00:00Z",
-      "expiresAt": "2026-12-31T23:59:59Z"
+      "expiresAt": "2027-03-31T23:59:59Z"
+    },
+    {
+      "id": "kraken-mica-eur-usdc-compliance-notice",
+      "brokers": ["KRAKEN_SPOT"],
+      "severity": "INFO",
+      "category": "COMPLIANCE_NOTICE",
+      "title": "EU MiCA SPOT QUOTE & NON-CUSTODIAL KEY GUARD",
+      "tickerText": "KRAKEN SPOT ADVISORY: EU MiCA compliance enforces regulated EUR & USDC spot pairs only (USDT disabled) with mandatory Trade-Only API key verification (Withdraw Funds OFF)",
+      "details": [
+        "Kraken Spot in Nexus AI routes exclusively through EU MiCA-compliant EUR (13 pairs) and USDC (10 pairs) spot markets.",
+        "Ensure 'Withdraw Funds' is disabled on your Kraken API key — ARGUS verifies Trade-Only permissions on every connection test."
+      ],
+      "affectedSymbols": ["BTC/USD", "ETH/USD", "SOL/USD", "XRP/USD", "LINK/USD", "AVAX/USD"],
+      "officialUrl": "https://status.kraken.com",
+      "startsAt": "2026-11-29T00:00:00Z",
+      "expiresAt": "2027-03-31T23:59:59Z"
     }
   ]
 }
