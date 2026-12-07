@@ -1,0 +1,9 @@
+{
+  "latestVersion": "8.4.0",
+  "argusVersion": "1.3.0",
+  "packageId": "com.aetheltech.nexus",
+  "apkUrl": "https://aetheltech-lab.github.io/Aetheltech_Portal/downloads/Nexus_AI_Mobile_v8.4.0.apk",
+  "sha256": "21b9107c896e90196446249b5e8abb87b80a225844e946596207a99091fc90e1",
+  "releaseDate": "2026-12-07",
+  "notes": "Unified v8.4.0 release: Zero-Ad experience, standalone PHONE DIRECT mode (Capital.com EU 1:30, Kraken Futures EU 10x, Paper Sandbox), Strategy Studio BUY/SELL & fixed-risk upgrades, and verified com.aetheltech.nexus signing."
+}
