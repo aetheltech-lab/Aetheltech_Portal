@@ -127,14 +127,14 @@
     <div class="eyebrow">Aetheltech Legal &amp; EU GDPR Data Protection</div>
     <h1>GDPR Privacy Policy (Zero Ads · Zero Cloud Secrets)</h1>
     <div class="meta">
-      <strong>Effective Date:</strong> December 7, 2026 &nbsp;|&nbsp;
-      <strong>Scope:</strong> Aetheltech Portal, Nexus AI Windows PC (v8.4.0) &amp; Nexus AI Mobile Android Direct APK (v8.4.0 · <code>com.aetheltech.nexus</code>) with Integrated ARGUS v1.3.0
+      <strong>Effective Date:</strong> December 8, 2026 &nbsp;|&nbsp;
+      <strong>Scope:</strong> Aetheltech Portal, Nexus AI Windows PC (v8.4.1) &amp; Nexus AI Mobile Android Direct APK (v8.4.1 · <code>com.aetheltech.nexus</code>) with Integrated ARGUS v1.3.1
     </div>
 
     <p>
       <strong>Aetheltech</strong> (&ldquo;we&rdquo;, &ldquo;our&rdquo;, or &ldquo;us&rdquo;) develops and operates the
-      <strong>Aetheltech Portal</strong> and the <strong>Nexus AI v8.4.0</strong> Windows desktop and Android mobile
-      (<code>com.aetheltech.nexus</code>) software applications, including the integrated <strong>ARGUS v1.3.0</strong>
+      <strong>Aetheltech Portal</strong> and the <strong>Nexus AI v8.4.1</strong> Windows desktop and Android mobile
+      (<code>com.aetheltech.nexus</code>) software applications, including the integrated <strong>ARGUS v1.3.1</strong>
       non-custodial quantitative automation and telemetry module. This policy explains how data is handled in compliance
       with the European Union General Data Protection Regulation (<strong>GDPR, Regulation (EU) 2016/679</strong>) and
       applicable Greek data protection law (Law 4624/2019).
@@ -162,6 +162,7 @@
       <li><strong>Firebase Authentication (Email &amp; UID):</strong> When you sign in on Nexus AI PC or Mobile to pair your own devices, Google Firebase Authentication processes your email address and unique user ID (<code>uid</code>) to enforce strict tenant isolation.</li>
       <li><strong>Strictly Non-Secret Firestore ARGUS Telemetry Sync (EU <code>eur3</code> Region):</strong> When PC ↔ Mobile Cloud Sync is active, credential-free status snapshots (<code>users/{uid}/argus_state/live</code>) and authenticated remote control commands (<code>users/{uid}/argus_commands/{cmdId}</code>) are synchronized through Google Cloud Firestore hosted in the <strong>European Union (<code>eur3</code> multi-region)</strong>. Payloads contain equity/P&amp;L metrics, active strategy preset IDs, and Prop Guard status only—never passwords, MT5 login IDs, or API keys.</li>
       <li><strong>Stripe Checkout &amp; Billing Metadata:</strong> When you settle an applicable 15% ARGUS live performance fee or make a voluntary contribution, your client email and calculated invoice/checkout metadata are transmitted to <strong>Stripe</strong> to generate an official checkout session. Payment card and banking details are processed exclusively by Stripe; Aetheltech never sees, receives, or stores card numbers or bank credentials.</li>
+      <li><strong>Anonymous Hashed Live Broker-Account Anti-Fraud Identifier (Live Mode Only):</strong> When executing in LIVE real-money mode (never in Paper, Demo, or Sandbox mode), the client derives an irreversible one-way cryptographic SHA-256 hash of the canonical broker and live account identifier (subsequently double-hashed server-side via HMAC-SHA256) strictly to enforce High-Water Mark billing continuity and prevent fee-evasion account hopping—raw broker login IDs, account numbers, passwords, and API keys are never transmitted or stored.</li>
       <li><strong>Local-Only Secrets &amp; Trading Ledgers (Never Uploaded):</strong> Broker and exchange credentials (FTMO / MT5 ECN terminals, Capital.com EU, Kraken Futures EU, Kraken Spot EU MiCA, Alpaca Markets) and Bring-Your-Own-Key (BYOK) AI keys (e.g., Google Gemini API key) are stored exclusively on your device using OS-backed encryption. SQLite order journals, walk-forward backtest caches, and <code>argus_live_status.json</code> remain local on your device.</li>
       <li><strong>Portal Release &amp; APK Update Checks:</strong> The Portal and Nexus AI Mobile check public static metadata (<code>mobile-version.json</code>, <code>bulletins.json</code>, and the public GitHub Releases API) without transmitting personal identifiers or advertising IDs. Optional Portal analytics (Firebase Analytics) remain disabled by default and load only upon explicit user consent.</li>
     </ul>
@@ -193,6 +194,7 @@
     <ul>
       <li><strong>Contractual Necessity (Art. 6(1)(b)):</strong> Processing your Firebase account email/UID, EU Firestore sync documents, and license/Stripe checkout metadata to deliver requested software features.</li>
       <li><strong>Consent (Art. 6(1)(a)):</strong> Optional device permissions and opt-in web analytics, revocable at any time.</li>
+      <li><strong>Legitimate Interest (Art. 6(1)(f)):</strong> Processing irreversible double-hashed live broker-account identifiers strictly for High-Water Mark performance-fee accounting integrity and anti-fraud protection without exposing raw broker credentials.</li>
       <li><strong>Legal Obligation (Art. 6(1)(c)):</strong> Retaining statutory billing and tax records where required under Greek and EU law.</li>
       <li><strong>Retention &amp; Account Deletion:</strong> Local vaults and ledgers remain on your device until you clear app storage or uninstall. You may request complete deletion of your Firebase Authentication record and <code>users/{uid}</code> Firestore documents at any time by emailing <a href="mailto:aetheltech@gmail.com">aetheltech@gmail.com</a>; verifiable erasure requests are fulfilled within 30 days (subject only to mandatory statutory accounting retention, if any).</li>
     </ul>
